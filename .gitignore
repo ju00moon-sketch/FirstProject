@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Unreal Engine 5 .gitignore
+# ---------------------------------------------------------------------------
+
+# Visual Studio / Rider files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Engine generated/temp folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Cache and intermediate files from platforms and tools
+*.userprefs
+*.usf
+*.ushc
+*.cache
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled source (should not exist anyway)
+*.o
+*.obj
+
+# Automation / plugin intermediate
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
