@@ -1,0 +1,47 @@
+# 텍스트 파일은 줄바꿈을 자동 정규화한다.
+* text=auto
+
+# ---------------------------------------------------------------------------
+# Git LFS 추적 대상
+#
+# 언리얼의 .uasset/.umap은 바이너리라서 일반 git으로 관리하면 수정할 때마다
+# 파일 전체가 히스토리에 새로 쌓인다. 텍스처 하나를 열 번 고치면 저장소에
+# 열 개의 사본이 남는 셈이라 금방 GB 단위로 불어난다. LFS는 실제 내용을
+# 별도 저장소에 두고 git에는 포인터만 남겨 이 문제를 막는다.
+# ---------------------------------------------------------------------------
+
+# 언리얼 에셋
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap filter=lfs diff=lfs merge=lfs -text
+
+# 3D 모델
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.3ds filter=lfs diff=lfs merge=lfs -text
+
+# 이미지 / 텍스처
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.bmp filter=lfs diff=lfs merge=lfs -text
+*.tif filter=lfs diff=lfs merge=lfs -text
+*.tiff filter=lfs diff=lfs merge=lfs -text
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+*.hdr filter=lfs diff=lfs merge=lfs -text
+*.dds filter=lfs diff=lfs merge=lfs -text
+
+# 오디오
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+
+# 영상
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+
+# 폰트
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
